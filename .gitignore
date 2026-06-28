@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+.env
+financial_fpa.db
+.pytest_cache/
+.streamlit/secrets.toml
